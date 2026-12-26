@@ -41,7 +41,7 @@ export default async function ProjectsPage() {
           </h2>
           <p className="sub-text" style={{textAlign: "center"}}>
             Both during my undergraduate degree, as well as after graduation, I worked for a variety of companies.
-            Below you'll find some information about these experiences. To download my full resume please click <a href="/resume/Anna Kis Resume.pdf" download="Anna Kis Resume.pdf" style={{color: "white"}}> here </a>.
+            Below you'll find some information about these experiences. To download my full resume please click <a href="/resume/Anna_Kis_Resume.pdf" download="Anna Kis Resume.pdf" style={{color: "white"}}> here </a>.
           </p>
         </div>
         <div className="w-full h-px bg-zinc-800" />

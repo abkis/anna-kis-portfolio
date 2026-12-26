@@ -35,19 +35,21 @@ export default async function ProjectsPage() {
   const others = projects.filter((p: Project) => p.priority >= 4);
 
   return (
-    <div className="relative pb-16" >
-      <div className="lg:px-8 md:space-y-16 md:pt-24 lg:pt-32" style={{paddingTop: "25rem"}}>
-        <div className="lg:mx-0">
-          <h2 className="text-3xl font-bold tracking-tightsm:text-4xl main-text" style={{color: "var(--text-color)"}}>
-            Projects
-          </h2>
-          <p className="sub-text" style={{textAlign: "center"}}>
-			    Below you'll find some of the projects I've worked on throughout the years.
-          </p>
+      <div className="relative pb-16" style={{paddingTop: "25rem"}}>
+        <div className="lg:px-8 md:space-y-16 md:pt-24 lg:pt-32">
+          <div className="lg:mx-0">
+            <h2 className="text-3xl font-bold tracking-tightsm:text-4xl main-text" style={{color: "var(--text-color)"}}>
+              Projects
+            </h2>
+            <p className="sub-text" style={{textAlign: "center"}}>
+            Below are some of the projects I've worked on throughout the years. For more information, please
+           see my <a href="github.com/abkis" style={{color: "white"}} target="_blank">GitHub</a>.
+            </p>
+          </div>
+          <div className="w-full h-px bg-zinc-800" />
+          <Projects featured={featured} top2={top2} top3={top3} others={others} page={"projects"}/>
         </div>
-        <div className="w-full h-px bg-zinc-800" />
-        <Projects featured={featured} top2={top2} top3={top3} others={others} page={"projects"}/>
       </div>
-    </div>
-  );
+    );
+
 }

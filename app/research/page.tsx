@@ -41,10 +41,10 @@ export default async function ProjectsPage() {
             Research
           </h2>
           <p className="sub-text" style={{textAlign: "center"}}>
-			    My research interests include group theory and representation theory. Below you will find
+			    My research interests are in combinatorics and free probability. Below you will find
           some information on my previous research endeavours.
           <p className="sub-text" style={{textAlign: "center"}}>
-          You can download my CV <a href={`/resume/Anna Kis CV.pdf`} download={`Anna Kis CV.pdf`} style={{color: "white"}}> here </a>.
+          You can download my CV <a href={`/resume/Anna_Kis_CV.pdf`} download={`Anna Kis CV.pdf`} style={{color: "white"}}> here </a>.
           </p>
           </p>
         </div>

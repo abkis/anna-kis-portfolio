@@ -17,7 +17,7 @@ export default function Home() {
 
       <div className="my-16 text-center animate-fade-in">
         <h2 className={`text-sm`} style={{color: "var(--sub-text-color)"}}>
-        Math Grad Student at the University of Ohio
+        Math Grad Student at the Ohio State University
         </h2>
       </div>
     </>

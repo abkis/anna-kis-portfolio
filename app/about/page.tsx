@@ -34,7 +34,8 @@ export default function About() {
               About Me
               </h2>
               <p className="sub-text" style={{textAlign: "center"}}>
-              Hi! My name is Anna Kis, I'm a first year graduate student at the University of Ohio. 
+              Hi! My name is Anna Kis, I'm a third year graduate student at the University of Ohio. My research focus 
+              is in combinatorics and free probability. 
                 I completed my undergraduate at the University of Waterloo, Canada, where I double majored in 
                 computer science and pure mathematics. I have also studied at Lund University, in Sweden, and 
                 École Polytechnique Fédérale de Lausanne, in Switzerland, while on exchange. Aside from my studies I 

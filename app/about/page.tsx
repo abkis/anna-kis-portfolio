@@ -33,8 +33,9 @@ export default function About() {
               <h2 className="text-3xl font-bold tracking-tightsm:text-4xl main-text" style={{color: "var(--text-color)"}}>
               About Me
               </h2>
-              <p className="sub-text" style={{textAlign: "center"}}>
-              Hi! My name is Anna Kis, I'm a first year graduate student at the University of Ohio. 
+              <p className="sub-text" style={{textAlign: "left"}}>
+              Hi! My name is Anna Kis, I'm a third year graduate student at the Ohio State University. My research focus 
+              is in combinatorics and free probability. 
                 I completed my undergraduate at the University of Waterloo, Canada, where I double majored in 
                 computer science and pure mathematics. I have also studied at Lund University, in Sweden, and 
                 École Polytechnique Fédérale de Lausanne, in Switzerland, while on exchange. Aside from my studies I 
